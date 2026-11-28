@@ -1,0 +1,4 @@
+role_id,role_title,min_percentage,min_cgpa,required_skills
+R001,Python API Intern,70,,Python; SQL; Git; FastAPI
+R002,Junior Data Analyst,75,,Python; SQL; Excel; Statistics
+R003,Backend Developer,,8.0,Python; SQL; Git; FastAPI; Docker

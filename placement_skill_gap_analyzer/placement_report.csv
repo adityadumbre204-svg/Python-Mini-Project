@@ -1,0 +1,10 @@
+student_id,student_name,programme,role_id,role_title,skill_match_score,matched_skills,missing_skills,unmet_criteria,classification
+S001,Aarav Shah,BCA,R003,Backend Developer,80.0,fastapi; git; python; sql,docker,CGPA not provided; missing required skills: docker,DOES NOT MEET STATED CRITERIA
+S001,Aarav Shah,BCA,R002,Junior Data Analyst,50.0,python; sql,excel; statistics,missing required skills: excel; statistics,DOES NOT MEET STATED CRITERIA
+S001,Aarav Shah,BCA,R001,Python API Intern,100.0,fastapi; git; python; sql,,,MEETS STATED CRITERIA
+S002,Diya Patel,BSc CS,R003,Backend Developer,20.0,python,docker; fastapi; git; sql,CGPA not provided; missing required skills: docker; fastapi; git; sql,DOES NOT MEET STATED CRITERIA
+S002,Diya Patel,BSc CS,R002,Junior Data Analyst,25.0,python,excel; sql; statistics,missing required skills: excel; sql; statistics,DOES NOT MEET STATED CRITERIA
+S002,Diya Patel,BSc CS,R001,Python API Intern,25.0,python,fastapi; git; sql,missing required skills: fastapi; git; sql,DOES NOT MEET STATED CRITERIA
+S003,Meera Rao,MCA,R003,Backend Developer,100.0,docker; fastapi; git; python; sql,,,MEETS STATED CRITERIA
+S003,Meera Rao,MCA,R002,Junior Data Analyst,50.0,python; sql,excel; statistics,percentage not provided; missing required skills: excel; statistics,DOES NOT MEET STATED CRITERIA
+S003,Meera Rao,MCA,R001,Python API Intern,100.0,fastapi; git; python; sql,,percentage not provided,DOES NOT MEET STATED CRITERIA

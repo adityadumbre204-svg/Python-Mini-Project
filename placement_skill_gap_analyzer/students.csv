@@ -1,0 +1,4 @@
+ID,name,programme,percentage,cgpa,skills
+S001,Aarav Shah,BCA,82,,Python; SQL; Git; FastAPI
+S002,Diya Patel,BSc CS,76,,Python; HTML; CSS
+S003,Meera Rao,MCA,,8.4,Python; SQL; Git; FastAPI; Docker

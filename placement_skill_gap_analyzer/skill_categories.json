@@ -1,0 +1,19 @@
+{
+  "Programming": {
+    "Python": {
+      "Web": [
+        "FastAPI",
+        "Django"
+      ]
+    },
+    "Java": {}
+  },
+  "Data": {
+    "SQL": {},
+    "Statistics": {}
+  },
+  "Tools": {
+    "Git": {},
+    "Docker": {}
+  }
+}

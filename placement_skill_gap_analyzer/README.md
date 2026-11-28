@@ -203,3 +203,18 @@ The comparison can miss:
 
 Students should review decisions, and placement teams can verify eligibility
 through interviews, work samples, or skills assessments.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1470" height="956" alt="Screenshot 2026-11-28 at 15 19 52" src="https://github.com/user-attachments/assets/1853ca4b-89e5-4bb4-a114-832e6327fd09" />
